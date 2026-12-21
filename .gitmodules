@@ -1,9 +1,6 @@
 [submodule "GNcourseBook"]
 	path = GNcourseBook
 	url = https://github.com/berng/GNcourseBook
-[submodule "brief/hikaru-hrn/lections-5"]
-	path = brief/hikaru-hrn/lections-5
-	url = https://github.com/Hikaru-Hrn/lections-5
 [submodule "brief/hikaru-hrn"]
 	path = brief/hikaru-hrn
 	url = https://github.com/Hikaru-Hrn/lections-5
